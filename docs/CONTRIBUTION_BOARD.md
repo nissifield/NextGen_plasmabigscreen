@@ -35,7 +35,7 @@ Live GitHub Project board: **[NextGen Compatibility & Contributions](https://git
 | [#12](https://github.com/nissifield/NextGen_plasmabigscreen/issues/12) | [Remote: Bluetooth/RF controllers](#12-remote-bluetoothrf-controllers) | Ready for contributors | — | `priority:P1` |
 | [#13](https://github.com/nissifield/NextGen_plasmabigscreen/issues/13) | [Streaming: browser DRM compatibility](#13-streaming-browser-drm-compatibility) | Ready for contributors | — | `priority:P2` |
 | [#14](https://github.com/nissifield/NextGen_plasmabigscreen/issues/14) | [Installer: transactional install and rollback](#14-installer-transactional-install-and-rollback) | Needs hardware validation | — | `priority:P0` |
-| [#15](https://github.com/nissifield/NextGen_plasmabigscreen/issues/15) | [QA: hardware test matrix and CI](#15-qa-hardware-test-matrix-and-ci) | In progress | `@Hitesh-XS` | `priority:P0` |
+| [#15](https://github.com/nissifield/NextGen_plasmabigscreen/issues/15) | [QA: hardware test matrix and CI](#15-qa-hardware-test-matrix-and-ci) | Done ([PR #18](https://github.com/nissifield/NextGen_plasmabigscreen/pull/18)) | `@Hitesh-XS` | `priority:P0` |
 | [#16](https://github.com/nissifield/NextGen_plasmabigscreen/issues/16) | [UX: accessibility and translations](#16-ux-accessibility-and-translations) | Backlog | — | `priority:P2` |
 
 ---
