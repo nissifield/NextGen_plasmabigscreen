@@ -78,8 +78,10 @@ Browse the live [GitHub Project Board](https://github.com/users/nissifield/proje
 | Displays | [#9 Multi-monitor & connector switching](https://github.com/nissifield/NextGen_plasmabigscreen/issues/9) · [#10 4K60/120, HDR and VRR research](https://github.com/nissifield/NextGen_plasmabigscreen/issues/10) | Untested — Ready for contributors | `P1` |
 | Remotes & CEC | [#11 HDMI-CEC adapters](https://github.com/nissifield/NextGen_plasmabigscreen/issues/11) · [#12 Bluetooth/RF controllers](https://github.com/nissifield/NextGen_plasmabigscreen/issues/12) | Experimental — Needs hardware validation | `P1` |
 | Streaming & DRM | [#13 Browser DRM compatibility](https://github.com/nissifield/NextGen_plasmabigscreen/issues/13) | Unverified / Restricted — Ready for contributors | `P2` |
-| Safety & QA | [#14 Transactional install & rollback](https://github.com/nissifield/NextGen_plasmabigscreen/issues/14) · [#15 Hardware test matrix & CI](https://github.com/nissifield/NextGen_plasmabigscreen/issues/15) (assigned to `@Hitesh-XS`) | `#14` Needs validation · `#15` In progress | `P0` |
+| Safety & QA | [#14 Transactional install & rollback](https://github.com/nissifield/NextGen_plasmabigscreen/issues/14) | Needs validation | `P0` |
 | UX & Inclusion | [#16 Accessibility and translations](https://github.com/nissifield/NextGen_plasmabigscreen/issues/16) | Backlog — Good first issue | `P2` |
+
+Hitesh-XS completed the automated QA and CI work tracked in [#15](https://github.com/nissifield/NextGen_plasmabigscreen/issues/15). Real hardware reports are still welcome for the open compatibility cards above. [Merged PR #18](https://github.com/nissifield/NextGen_plasmabigscreen/pull/18)
 
 ### How to Contribute (Human-First, 3 Steps)
 
